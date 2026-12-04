@@ -1,0 +1,19 @@
+﻿task;method;parameters;val_f1;val_accuracy;threshold
+multilabel;KNN;"{""n_neighbors"": 5}";0.8897243107769424;0.89;0.5
+multilabel;KNN;"{""n_neighbors"": 15}";0.8795664391810518;0.88;0.5
+multilabel;KNN;"{""n_neighbors"": 35}";0.8899009108197378;0.89;0.5
+multilabel;SVM;"{""C"": 0.01}";0.92;0.92;0.0
+multilabel;SVM;"{""C"": 0.1}";0.92;0.92;0.0
+multilabel;SVM;"{""C"": 1.0}";0.8899009108197378;0.89;0.0
+multilabel;Decision Tree;"{""max_depth"": 6}";0.7744922341696536;0.77;0.5
+multilabel;Decision Tree;"{""max_depth"": 12}";0.7974129546780782;0.78;0.5
+multilabel;Decision Tree;"{""max_depth"": 24}";0.7974129546780782;0.78;0.5
+multilabel;Random Forest;"{""max_depth"": 10}";0.8698828946051447;0.87;0.5
+multilabel;Random Forest;"{""max_depth"": 20}";0.8698828946051447;0.87;0.5
+multilabel;Random Forest;"{""max_depth"": null}";0.8698828946051447;0.87;0.5
+multilabel;Bagging;"{""depth"": 8}";0.8298468621759584;0.83;0.5
+multilabel;Bagging;"{""depth"": 14}";0.8452380952380952;0.84;0.5
+multilabel;Bagging;"{""depth"": null}";0.8452380952380952;0.84;0.5
+multilabel;Gradient Boosting;"{""max_leaf_nodes"": 15}";0.9199679871948779;0.92;0.5
+multilabel;Gradient Boosting;"{""max_leaf_nodes"": 31}";0.9199679871948779;0.92;0.5
+multilabel;Gradient Boosting;"{""max_leaf_nodes"": 63}";0.9199679871948779;0.92;0.5

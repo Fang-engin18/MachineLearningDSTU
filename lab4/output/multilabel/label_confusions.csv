@@ -1,0 +1,37 @@
+﻿method;label;tn;fp;fn;tp
+KNN;food_containers;82;18;2;98
+KNN;can;82;18;2;98
+KNN;vehicles_2;98;2;18;82
+KNN;rocket;98;2;18;82
+SVM;food_containers;90;10;4;96
+SVM;can;90;10;4;96
+SVM;vehicles_2;96;4;10;90
+SVM;rocket;96;4;10;90
+Decision Tree;food_containers;76;24;13;87
+Decision Tree;can;76;24;13;87
+Decision Tree;vehicles_2;86;14;21;79
+Decision Tree;rocket;86;14;21;79
+Random Forest;food_containers;90;10;4;96
+Random Forest;can;90;10;4;96
+Random Forest;vehicles_2;96;4;10;90
+Random Forest;rocket;96;4;10;90
+Bagging;food_containers;87;13;8;92
+Bagging;can;87;13;8;92
+Bagging;vehicles_2;92;8;13;87
+Bagging;rocket;92;8;13;87
+Gradient Boosting;food_containers;90;10;3;97
+Gradient Boosting;can;90;10;3;97
+Gradient Boosting;vehicles_2;97;3;10;90
+Gradient Boosting;rocket;97;3;10;90
+CNN-1;food_containers;87;13;5;95
+CNN-1;can;87;13;6;94
+CNN-1;vehicles_2;96;4;13;87
+CNN-1;rocket;94;6;13;87
+CNN-3;food_containers;84;16;5;95
+CNN-3;can;81;19;4;96
+CNN-3;vehicles_2;95;5;19;81
+CNN-3;rocket;95;5;15;85
+CNN-Pool-BN;food_containers;91;9;4;96
+CNN-Pool-BN;can;89;11;4;96
+CNN-Pool-BN;vehicles_2;96;4;10;90
+CNN-Pool-BN;rocket;97;3;11;89

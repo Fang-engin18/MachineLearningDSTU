@@ -1,0 +1,19 @@
+﻿task;method;parameters;val_f1;val_accuracy;threshold
+categorical;KNN;"{""n_neighbors"": 5}";0.8014305332553344;0.8133333333333334;
+categorical;KNN;"{""n_neighbors"": 15}";0.7657992352907607;0.7866666666666666;
+categorical;KNN;"{""n_neighbors"": 35}";0.7629833024651477;0.7866666666666666;
+categorical;SVM;"{""C"": 0.01}";0.892975011786893;0.8933333333333333;
+categorical;SVM;"{""C"": 0.1}";0.8864985994397759;0.8866666666666667;
+categorical;SVM;"{""C"": 1.0}";0.8865259859319266;0.8866666666666667;
+categorical;Decision Tree;"{""max_depth"": 6}";0.7784748520011071;0.7733333333333333;
+categorical;Decision Tree;"{""max_depth"": 12}";0.7471619273999481;0.7466666666666667;
+categorical;Decision Tree;"{""max_depth"": 24}";0.7530833787262221;0.7533333333333333;
+categorical;Random Forest;"{""max_depth"": 10}";0.8939289805269186;0.8933333333333333;
+categorical;Random Forest;"{""max_depth"": 20}";0.9264572769727408;0.9266666666666666;
+categorical;Random Forest;"{""max_depth"": null}";0.9264572769727408;0.9266666666666666;
+categorical;Bagging;"{""depth"": 8}";0.8875096430324706;0.8866666666666667;
+categorical;Bagging;"{""depth"": 14}";0.880540486437794;0.88;
+categorical;Bagging;"{""depth"": null}";0.880540486437794;0.88;
+categorical;Gradient Boosting;"{""max_leaf_nodes"": 15}";0.9007626050658432;0.9;
+categorical;Gradient Boosting;"{""max_leaf_nodes"": 31}";0.9139194139194139;0.9133333333333333;
+categorical;Gradient Boosting;"{""max_leaf_nodes"": 63}";0.8812461950078503;0.88;
